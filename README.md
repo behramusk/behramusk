@@ -1,4 +1,4 @@
-# Hi, I'm Behram! 👋
+# WELCOME ! 👋
 
 I'm currently studying **Management Information Systems (MIS)**. Rather than getting bogged down in complex theories, I love building practical tools that actually work, solve problems, and make things easier.
 
