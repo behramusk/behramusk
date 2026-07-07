@@ -10,7 +10,4 @@ I don't try to reinvent the wheel when coding; I embrace the modern **"Vibe Codi
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![Vibe Coding](https://img.shields.io/badge/AI_Prompting_&_Vibe_Coding-000000?style=for-the-badge&logo=openai&logoColor=white)
 
-### 📈 GitHub Stats
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=behramusk&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1E1E1E" alt="GitHub Stats" />
-</div>
+
